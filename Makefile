@@ -45,6 +45,15 @@ dicionario/xerados/typst/termos.typ: RI.json trebellos/json_a_typst_termos.jq
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_termos.jq $< > dicionario/xerados/typst/termos.typ
 
+termos2: dicionario/xerados/json/termos.json
+dicionario/xerados/json/termos.json: RI.json trebellos/json_termos.jq
+	$(shell mkdir -p dicionario/xerados/json)
+	jq -r -f trebellos/json_termos.jq $< > dicionario/xerados/json/termos.json
+
+pdf2: dicionario/xerados/pdf/dicionario2.pdf
+dicionario/xerados/pdf/dicionario2.pdf: dicionario/xerados/json/termos.json
+	$(shell mkdir -p dicionario/xerados/pdf)
+	typst $(METODO) $(OPCIONS_PDF) dicionario/termos.typ dicionario/xerados/pdf/dicionario2.pdf
 
 # Xera os contidos do vocabulario trilingüe en formato Typst, a partir do JSON
 vocabulario: dicionario/xerados/typst/vocabulario.typ
