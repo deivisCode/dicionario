@@ -5,14 +5,15 @@ SHELL := bash
 
 METODO := compile
 DEPENDENCIAS_PDF := \
-	RI.json                                  \
-	dicionario/xerados/typst/termos.typ      \
-	dicionario/xerados/typst/vocabulario.typ \
-	dicionario/fontes/*                      \
-	dicionario/figuras/*                     \
-	dicionario/partes/*                      \
-	dicionario/funcions.typ                  \
-	dicionario/datos.typ                     \
+	RI.json                                   \
+	dicionario/xerados/typst/termos.typ       \
+	dicionario/xerados/typst/vocabulario.typ  \
+	dicionario/xerados/typst/bibliografia.typ \
+	dicionario/fontes/*                       \
+	dicionario/figuras/*                      \
+	dicionario/partes/*                       \
+	dicionario/funcions.typ                   \
+	dicionario/datos.typ                      \
 	dicionario/dicionario.typ
 OPCIONS_PDF := \
 	--pdf-tagged=true             \
@@ -54,6 +55,14 @@ dicionario/xerados/typst/vocabulario.typ: RI.json trebellos/json_a_typst_vocabul
 	@echo -e "\n\033[32mXerando o Vocabulario\033[0m"
 	$(shell mkdir -p dicionario/xerados/typst)
 	jq -r -f trebellos/json_a_typst_vocabulario.jq $< > dicionario/xerados/typst/vocabulario.typ
+
+
+# Xera os contidos da bibliografía
+bibliografia: dicionario/xerados/typst/bibliografia.typ
+dicionario/xerados/typst/bibliografia.typ: RI.json trebellos/json_a_typst_bibliografia.jq
+	@echo -e "\n\033[32mXerando a Bibliografia\033[0m"
+	$(shell mkdir -p dicionario/xerados/typst)
+	jq -r -f trebellos/json_a_typst_bibliografia.jq $< > dicionario/xerados/typst/bibliografia.typ
 
 
 # Xera continuamente un BORRADOR dos contidos en formato HTML, en 127.0.0.1:3000/dicionario.html

@@ -406,3 +406,7 @@
         )
     }
 }
+
+#let fonte(clave) = {
+    place(hide(cite(label(clave))))
+}
