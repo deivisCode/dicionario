@@ -124,6 +124,21 @@
     doc
 }
 
+#let cargar_termos() = {
+    let termos = json("/xerados/json/termos.json")
+    for termo in termos {
+        box[#move(dx: -1em, [#heading(depth: 3, termo.termo)#label(termo.termo)])]
+        for (i, acepcion) in termo.acepcions.enumerate(start: 1) {
+            if termo.acepcions.len() > 1 { strong[#i.] }
+            eval(acepcion.definicion, mode: "markup")
+        }
+        linebreak()
+        // [*Véxase*: #termo.relacionadas.map(r => link(label(r), r)).join("; ")]
+        [*Véxase*: #termo.relacionadas.join("; ")]
+        linebreak()
+    }
+}
+
 
 // Estilo para o anexo final do vocabulario trilingüe
 #let estilo_vocabulario(doc) = {
@@ -187,13 +202,13 @@
 
     if termos {
         show: estilo_termos
-        include("/xerados/typst/termos.typ")
+        cargar_termos()
     }
 
-    if vocabulario {
-        show: estilo_vocabulario
-        include("/xerados/typst/vocabulario.typ")
-    }
+    // if vocabulario {
+    //     show: estilo_vocabulario
+    //     include("/xerados/typst/vocabulario.typ")
+    // }
 
     if bibliografia  { include("/partes/bibliografia.typ") }
     if contraportada { include("/partes/contraportada.typ") }

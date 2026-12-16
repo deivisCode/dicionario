@@ -1,18 +1,17 @@
 SHELL := bash
 
-.PHONY: filtrar contar termos borrador validar vocabulario
+.PHONY: filtrar contar termos borrador validar
 .PRECIOUS: dicionario/xerados/html/dicionario.html
 
 METODO := compile
 DEPENDENCIAS_PDF := \
-	RI.json                                  \
-	dicionario/xerados/typst/termos.typ      \
-	dicionario/xerados/typst/vocabulario.typ \
-	dicionario/fontes/*                      \
-	dicionario/figuras/*                     \
-	dicionario/partes/*                      \
-	dicionario/funcions.typ                  \
-	dicionario/datos.typ                     \
+	RI.json                             \
+	dicionario/xerados/json/termos.json \
+	dicionario/fontes/*                 \
+	dicionario/figuras/*                \
+	dicionario/partes/*                 \
+	dicionario/funcions.typ             \
+	dicionario/datos.typ                \
 	dicionario/dicionario.typ
 OPCIONS_PDF := \
 	--pdf-tagged=true             \
@@ -39,27 +38,10 @@ dicionario/xerados/pdf/dicionario.pdf: $(DEPENDENCIAS_PDF)
 	typst $(METODO) $(OPCIONS_PDF) dicionario/dicionario.typ dicionario/xerados/pdf/dicionario.pdf
 
 
-# Xera os termos do dicionario en formato Typst, a partir do JSON
-termos: dicionario/xerados/typst/termos.typ
-dicionario/xerados/typst/termos.typ: RI.json trebellos/json_a_typst_termos.jq
-	$(shell mkdir -p dicionario/xerados/typst)
-	jq -r -f trebellos/json_a_typst_termos.jq $< > dicionario/xerados/typst/termos.typ
-
-termos2: dicionario/xerados/json/termos.json
+termos: dicionario/xerados/json/termos.json
 dicionario/xerados/json/termos.json: RI.json trebellos/json_termos.jq
 	$(shell mkdir -p dicionario/xerados/json)
 	jq -r -f trebellos/json_termos.jq $< > dicionario/xerados/json/termos.json
-
-pdf2: dicionario/xerados/pdf/dicionario2.pdf
-dicionario/xerados/pdf/dicionario2.pdf: dicionario/xerados/json/termos.json
-	$(shell mkdir -p dicionario/xerados/pdf)
-	typst $(METODO) $(OPCIONS_PDF) dicionario/termos.typ dicionario/xerados/pdf/dicionario2.pdf
-
-# Xera os contidos do vocabulario trilingüe en formato Typst, a partir do JSON
-vocabulario: dicionario/xerados/typst/vocabulario.typ
-dicionario/xerados/typst/vocabulario.typ: RI.json trebellos/json_a_typst_vocabulario.jq
-	$(shell mkdir -p dicionario/xerados/typst)
-	jq -r -f trebellos/json_a_typst_vocabulario.jq $< > dicionario/xerados/typst/vocabulario.typ
 
 
 # Xera continuamente un BORRADOR dos contidos en formato HTML, en 127.0.0.1:3000/dicionario.html
