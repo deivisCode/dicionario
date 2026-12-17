@@ -87,6 +87,15 @@ snl:
 	jq --arg LETRA $(LETRA) -f trebellos/json_a_letra.jq RI.json | yq -Poy '.' > dicionario/xerados/yaml/$(LETRA).yaml
 
 
+grafo: dicionario/xerados/svg/grafo.svg
+dicionario/xerados/svg/grafo.svg: dicionario/xerados/dot/grafo.dot
+	$(shell mkdir -p dicionario/xerados/svg)
+	dot -Tsvg -odicionario/xerados/svg/grafo.svg dicionario/xerados/dot/grafo.dot
+dicionario/xerados/dot/grafo.dot: RI.json
+	$(shell mkdir -p dicionario/xerados/dot)
+	jq -r -f trebellos/json_a_dot.jq RI.json > dicionario/xerados/dot/grafo.dot
+
+
 # Filtrar os ficheiros XML orixinais e xerar un JSON (agora mesmo non se usa para nada)
 filtrar:
 	uv run trebellos/filtro_XML_JSON/filtro_XML_JSON.py
