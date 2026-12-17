@@ -1,6 +1,6 @@
 SHELL := bash
 
-.PHONY: filtrar contar termos borrador validar vocabulario snl
+.PHONY: filtrar contar termos borrador validar vocabulario snl grafo
 .PRECIOUS: dicionario/xerados/html/dicionario.html
 
 METODO := compile
@@ -85,6 +85,13 @@ snl:
 	@echo -e "\033[32mTermos da letra $(LETRA) en formato YAML en dicionario/xerados/yaml\033[0m"
 	$(shell mkdir -p dicionario/xerados/yaml)
 	jq --arg LETRA $(LETRA) -f trebellos/json_a_letra.jq RI.json | yq -Poy '.' > dicionario/xerados/yaml/$(LETRA).yaml
+
+
+# Xera un grafo ca información dos termos e de súas palabras relacionadas
+grafo: dicionario/xerados/png/grafo.png
+dicionario/xerados/svg/grafo.svg: RI.json trebellos/grafo.py
+	$(shell mkdir -p dicionario/xerados/png)
+	uv run trebellos/grafo.py
 
 
 # Filtrar os ficheiros XML orixinais e xerar un JSON (agora mesmo non se usa para nada)
