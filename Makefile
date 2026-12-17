@@ -1,6 +1,6 @@
 SHELL := bash
 
-.PHONY: filtrar contar termos borrador validar vocabulario snl
+.PHONY: filtrar contar termos borrador validar vocabulario snl grafo pgrafo
 .PRECIOUS: dicionario/xerados/html/dicionario.html
 
 METODO := compile
@@ -94,6 +94,12 @@ dicionario/xerados/svg/grafo.svg: dicionario/xerados/dot/grafo.dot
 dicionario/xerados/dot/grafo.dot: RI.json
 	$(shell mkdir -p dicionario/xerados/dot)
 	jq -r -f trebellos/json_a_dot.jq RI.json > dicionario/xerados/dot/grafo.dot
+
+
+pgrafo: dicionario/xerados/svg/pgrafo.svg
+dicionario/xerados/svg/pgrafo.svg: RI.json trebellos/grafo.py
+	$(shell mkdir -p dicionario/xerados/png)
+	uv run trebellos/grafo.py
 
 
 # Filtrar os ficheiros XML orixinais e xerar un JSON (agora mesmo non se usa para nada)
