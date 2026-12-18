@@ -87,10 +87,15 @@ snl:
 	jq --arg LETRA $(LETRA) -f trebellos/json_a_letra.jq RI.json | yq -Poy '.' > dicionario/xerados/yaml/$(LETRA).yaml
 
 
+# https://graphviz.org/Gallery/undirected/gd_1994_2007.html
 grafo: dicionario/xerados/svg/grafo.svg
 dicionario/xerados/svg/grafo.svg: dicionario/xerados/dot/grafo.dot
 	$(shell mkdir -p dicionario/xerados/svg)
-	dot -Tsvg -odicionario/xerados/svg/grafo.svg dicionario/xerados/dot/grafo.dot
+	sfdp dicionario/xerados/dot/grafo.dot \
+	| cluster -C9 \
+	| gvmap -e \
+	| neato -Ecolor="#ff000000" -n2 \
+	| dot -Tsvg > dicionario/xerados/svg/grafo.svg
 dicionario/xerados/dot/grafo.dot: RI.json
 	$(shell mkdir -p dicionario/xerados/dot)
 	jq -r -f trebellos/json_a_dot.jq RI.json > dicionario/xerados/dot/grafo.dot
