@@ -89,8 +89,10 @@ snl:
 
 # Xera un grafo ca información dos termos e de súas palabras relacionadas
 grafo: dicionario/xerados/png/grafo.png
-dicionario/xerados/svg/grafo.svg: RI.json trebellos/grafo.py
+dicionario/xerados/png/grafo.png: RI.json trebellos/grafo.py
 	$(shell mkdir -p dicionario/xerados/png)
+	$(shell mkdir -p dicionario/xerados/dot)
+	$(shell mkdir -p dicionario/xerados/cogombros)
 	uv run trebellos/grafo.py
 
 

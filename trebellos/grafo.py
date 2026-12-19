@@ -45,12 +45,15 @@ else:
     print("Calculando posicións")
     # Por si acaso, sacado da documentación de networkx
     H = nx.convert_node_labels_to_integers(grafo, label_attribute="node_label")
-    H_layout = nx.nx_pydot.pydot_layout(H, prog="sfdp")
+    # H_layout = nx.nx_pydot.pydot_layout(H, prog="sfdp")
+    H_layout = nx.nx_agraph.graphviz_layout(H, prog="sfdp", args="-Noverlap=none")
     posicions = {H.nodes[n]["node_label"]: p for n, p in H_layout.items()}
 
     print("Empepinando posicions")
     with open("posicions.pkl", "wb") as f:
         pickle.dump(posicions, f)
+
+nx.drawing.nx_pydot.write_dot(grafo, "dicionario/xerados/dot/grafo.dot")
 
 
 ##############################################################################
@@ -78,5 +81,10 @@ nx.draw_networkx_nodes(
     alpha=0.9,
     node_color=cores,
     cmap=plt.cm.jet,
+)
+nx.draw_networkx_labels(
+    grafo,
+    pos=posicions,
+    ax=lenzo,
 )
 ventana.savefig("dicionario/xerados/png/grafo.png")
