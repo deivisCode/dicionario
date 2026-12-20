@@ -6,6 +6,13 @@ dependencies = [
     "jsonschema>=4.26.0",
     "matplotlib>=3.11.2",
     "networkx>=3.7",
-    "pydot>=4.0.1",
-    "pygraphviz>=2.0.4",
+    "pygraphviz",
 ]
+
+[tool.uv.workspace]
+members = [
+    "pygraphviz",
+]
+
+[tool.uv.sources]
+pygraphviz = { workspace = true }
