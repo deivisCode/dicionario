@@ -93,6 +93,7 @@ dicionario/xerados/png/grafo.png: RI.json trebellos/grafo.py
 	$(shell mkdir -p dicionario/xerados/png)
 	$(shell mkdir -p dicionario/xerados/dot)
 	$(shell mkdir -p dicionario/xerados/cogombros)
+	$(shell mkdir -p dicionario/xerados/graphml)
 	uv run trebellos/grafo.py
 
 

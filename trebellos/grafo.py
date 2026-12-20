@@ -43,27 +43,27 @@ if os.path.exists("posicions.pkl"):
         posicions = pickle.load(f)
 else:
     print("Calculando posicións")
-    # Por si acaso, sacado da documentación de networkx
-    H = nx.convert_node_labels_to_integers(grafo, label_attribute="node_label")
     # :NOTA: fai falla clonar pygraphviz e logo facer 'uv add pygraphviz@pygraphviz/'
-    H_layout = nx.nx_agraph.graphviz_layout(
-        H,
+    posicions = nx.nx_agraph.pygraphviz_layout(
+        grafo,
         prog="sfdp",
         args="-Noverlap=none, -Nbeautufy=true"
     )
-    posicions = {H.nodes[n]["node_label"]: p for n, p in H_layout.items()}
 
-    print("Empepinando posicions")
+    print("Creando cogombros")
     with open("posicions.pkl", "wb") as f:
         pickle.dump(posicions, f)
+    print("Cogombros feitos")
 
 nx.drawing.nx_pydot.write_dot(grafo, "dicionario/xerados/dot/grafo.dot")
+nx.write_graphml(grafo, "dicionario/xerados/graphml/grafo.graphml")
 
 
 ##############################################################################
 # Visualización
 
 # Matplotlib ------------------------------------
+print("Xerando figura")
 ventana = plt.figure(figsize=(25, 25))
 lenzo = ventana.add_subplot(
     1, 1, 1,
