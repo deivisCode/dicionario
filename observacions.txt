@@ -9,6 +9,9 @@ Termos concretos:
 - 'Ritcher, escala de' ten un ' 4. ' problemático
 - referencias a 'Sellmeier, ecuación de', pero non está no dicionario (dixital nin papel)
 - 'intensidade' non está
+- 'portador de carga' non está
+- 'integral' non está
+- 'pé de rei'
 
 Notas xerais:
 - Hai termos que están no dicionario real e non nos DOCX

@@ -35731,12 +35731,11 @@
     "ten_figuras": false,
     "relacionadas": [
       "unidades electrostáticas",
-      "BAAS",
-      "unidades básicas",
+      "unidade básica",
       "unidades electromagnéticas",
-      "Asociación británica para o avance das Ciencias",
-      "unidades",
-      "Coulomb"
+      "unidade",
+      "Coulomb, lei de",
+      "Sistema Internacional de Unidades"
     ],
     "acepcions": [
       {
@@ -35745,7 +35744,7 @@
           "gl": {
             "Denominacion": "c.g.s.",
             "VarianteXeografica": "",
-            "Definicion": "Sistema de unidades creado pola Asociación británica para o avance das Ciencias (BAAS) a mediados do s. XIX. Parte da adopción de tres unidades básicas: centímetro, gramo e segundo, como unidades respectivas de lonxitude, masa e tempo. Posteriormente, á hora de introducir magnitudes electromagnéticas, apareceron varios subsistemas, segundo se definiran as unidades electrostáticas, partindo da lei de Coulomb ou as unidades electromagnéticas, partindo da interacción magnética entre correntes eléctricas; o sistema caeu en desuso. V. Sistema Internacional de Unidades; Apéndice Final A.",
+            "Definicion": "Sistema de unidades creado pola Asociación británica para o avance das Ciencias (BAAS) a mediados do s. XIX. Parte da adopción de tres unidades básicas: centímetro, gramo e segundo, como unidades respectivas de lonxitude, masa e tempo. Posteriormente, á hora de introducir magnitudes electromagnéticas, apareceron varios subsistemas, segundo se definiran as unidades electrostáticas, partindo da lei de Coulomb ou as unidades electromagnéticas, partindo da interacción magnética entre correntes eléctricas; o sistema caeu en desuso.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -35813,8 +35812,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "HP.",
-      "watts"
+      "watt",
+      "cabalo de vapor"
     ],
     "acepcions": [
       {
@@ -35823,8 +35822,8 @@
           "gl": {
             "Denominacion": "cabalo de potencia",
             "VarianteXeografica": "",
-            "Definicion": "Sb. HP. Unidade de medida suxerida por T. Savery e formulada por J. Watt para expresar a potencia das máquinas en función da velocidade de traballo dos cabalos. Equivale aproximadamente a 746 watts.",
-            "Simbolo": "",
+            "Definicion": "Unidade de medida suxerida por T. Savery e formulada por J. Watt para expresar a potencia das máquinas en función da velocidade de traballo dos cabalos. Equivale aproximadamente a 746 watts.",
+            "Simbolo": "HP",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -35891,10 +35890,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "cabalo europeo ",
-      "métrico",
       "potencia",
-      "watts"
+      "watt",
+      "cabalo de potencia"
     ],
     "acepcions": [
       {
@@ -35903,8 +35901,8 @@
           "gl": {
             "Denominacion": "cabalo de vapor",
             "VarianteXeografica": "",
-            "Definicion": "Sb. CV. Unidade de medida de potencia que equivale aproximadamente a 735 watts. Tamén se coñece como cabalo europeo ou métrico.",
-            "Simbolo": "",
+            "Definicion": "Unidade de medida de potencia que equivale aproximadamente a 735 watts. Tamén se coñece como cabalo europeo ou métrico.",
+            "Simbolo": "CV",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -36045,7 +36043,9 @@
     "termo": "cable coaxial",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "Faraday, gaiola de"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -36053,7 +36053,7 @@
           "gl": {
             "Denominacion": "cable coaxial",
             "VarianteXeografica": "",
-            "Definicion": "Un cable que contén un conductor central rodeado por un illante, e outro conductor concéntrico co primeiro. Emprégase en telecomunicacións permitindo o transporte de información en longas distancias. O conductor externo produce un efecto de apantallamento diminuíndo as posibles interferencias. V. Faraday, gaiola de.",
+            "Definicion": "Un cable que contén un conductor central rodeado por un illante, e outro conductor concéntrico co primeiro. Emprégase en telecomunicacións permitindo o transporte de información en longas distancias. O conductor externo produce un efecto de apantallamento diminuíndo as posibles interferencias.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -36120,9 +36120,7 @@
     "termo": "cable cuántico",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "portadores"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -36198,7 +36196,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Maquina"
+      "máquina simple",
+      "Atwood, máquina de"
     ],
     "acepcions": [
       {
@@ -36275,8 +36274,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "elos",
-      "xuntas"
+      "elo",
+      "xunta cinemática"
     ],
     "acepcions": [
       {
@@ -36352,10 +36351,7 @@
     "termo": "cadea pp",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "Ciclo",
-      "Ciclo protón-protón"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -36363,9 +36359,11 @@
           "gl": {
             "Denominacion": "cadea pp",
             "VarianteXeografica": "",
-            "Definicion": "Ciclo protón-protón.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "ciclo protón-protón"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -36428,13 +36426,11 @@
   },
   {
     "termo": "cadmio",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "número",
       "número atómico",
-      "Elemento químico",
-      "Elemento",
+      "elemento químico",
       "isótopos"
     ],
     "acepcions": [
@@ -36444,8 +36440,8 @@
           "gl": {
             "Denominacion": "cadmio",
             "VarianteXeografica": "",
-            "Definicion": "Sb. Cd. Elemento químico de número atómico 48, descuberto no 1817, por F. Stromeyer. Preséntase na natureza en forma de oito isótopos Cd-106 (1,2 %), Cd-108 (0,9 %), Cd-110 (12,4 %), Cd-111 (12,8 %), Cd-112 (24,0 %), Cd-113 (12,3 %), Cd-114 (28,8 %) e Cd-116 (7,6 %), coñecéndose ata 27 isótopos artificiais. Metal pouco abundante, brando e de cor prateada; debido á súa capacidade de absorber neutróns térmicos emprégase na construcción de elementos de control nas centrais nucleares. MA. 112, 41 u; Pf. 321,07 ºC; Peb. 767 °C;  8650 kgm-3.",
-            "Simbolo": "",
+            "Definicion": "Elemento químico de número atómico 48, descuberto no 1817, por F. Stromeyer. Preséntase na natureza en forma de oito isótopos Cd-106 (1.2 %), Cd-108 (0.9 %), Cd-110 (12.4 %), Cd-111 (12.8 %), Cd-112 (24.0 %), Cd-113 (12.3 %), Cd-114 (28.8 %) e Cd-116 (7.6 %), coñecéndose ata 27 isótopos artificiais. Metal pouco abundante, brando e de cor prateada; debido á súa capacidade de absorber neutróns térmicos emprégase na construcción de elementos de control nas centrais nucleares. MA. 112, 41 u; Pf. 321,07 ºC; Peb. 767 °C; $rho$ 8650 kg·m⁻³.",
+            "Simbolo": "Cd",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -36512,7 +36508,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "fluído"
+      "fluído",
+      "viscosidade"
     ],
     "acepcions": [
       {
@@ -36521,7 +36518,7 @@
           "gl": {
             "Denominacion": "caída de presión",
             "VarianteXeografica": "",
-            "Definicion": "Perda de enerxía que experimenta un fluído en movemento. Principalmente é debida ás forzas de rozamento que se establecen entre as capas do fluído. Tamén existen perdas menores nos distintos elementos dunha conducción: válvulas, cóbados, estreitamentos, ancheamentos, etc. V. viscosidade.",
+            "Definicion": "Perda de enerxía que experimenta un fluído en movemento. Principalmente é debida ás forzas de rozamento que se establecen entre as capas do fluído. Tamén existen perdas menores nos distintos elementos dunha conducción: válvulas, cóbados, estreitamentos, ancheamentos, etc.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -36591,12 +36588,12 @@
     "relacionadas": [
       "aceleración",
       "MRUV",
-      "terminal",
       "aceleración da gravidade",
-      "forzas",
-      "velocidade límite ",
-      "forzas de rozamento",
-      "velocidade"
+      "velocidade límite",
+      "velocidade terminal",
+      "forza de rozamento",
+      "velocidade",
+      "gravidade terrestre"
     ],
     "acepcions": [
       {
@@ -36605,7 +36602,7 @@
           "gl": {
             "Denominacion": "caída libre dos corpos",
             "VarianteXeografica": "",
-            "Definicion": "Efecto de caída dun corpo baixo a acción exclusiva da aceleración da gravidade, suposta constante, e sen considerar a acción das forzas de rozamento co aire, polo que sería un caso particular de MRUV. Só pode considerarse como unha primeira aproximación, preto da superficie dun planeta e en ausencia de aire, sendo o valor medio da aceleración de caída para o caso da Terra duns 9,80 m·s-2, aínda que varía coa latitude e a altitude, entre outros factores. (V. gravidade terrestre). Tendo en conta que a resistencia do aire ao avance dos corpos é proporcional á rapidez de caída, ou ao cadrado da devandita rapidez segundo diferentes condicións, a aceleración que realmente adquire un corpo vai diminuíndo durante a caída, podendo chegar ata unha aceleración nula; a partir dese intre o corpo cae cunha velocidade velocidade límite ou terminal constante. O valor desta velocidade límite aumenta coa masa do corpo. En calquera caso, canto menor sexa a densidade dun corpo, máis se afastará o seu comportamento do modelo ideal.",
+            "Definicion": "Efecto de caída dun corpo baixo a acción exclusiva da aceleración da gravidade, suposta constante, e sen considerar a acción das forzas de rozamento co aire, polo que sería un caso particular de MRUV. Só pode considerarse como unha primeira aproximación, preto da superficie dun planeta e en ausencia de aire, sendo o valor medio da aceleración de caída para o caso da Terra duns 9.80 m·s⁻², aínda que varía coa latitude e a altitude, entre outros factores. Tendo en conta que a resistencia do aire ao avance dos corpos é proporcional á rapidez de caída, ou ao cadrado da devandita rapidez segundo diferentes condicións, a aceleración que realmente adquire un corpo vai diminuíndo durante a caída, podendo chegar ata unha aceleración nula; a partir dese intre o corpo cae cunha velocidade velocidade límite ou terminal constante. O valor desta velocidade límite aumenta coa masa do corpo. En calquera caso, canto menor sexa a densidade dun corpo, máis se afastará o seu comportamento do modelo ideal.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -36670,13 +36667,11 @@
   },
   {
     "termo": "calcio",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "número",
       "número atómico",
-      "Elemento químico",
-      "Elemento",
+      "elemento químico",
       "isótopos"
     ],
     "acepcions": [
@@ -36686,8 +36681,8 @@
           "gl": {
             "Denominacion": "calcio",
             "VarianteXeografica": "",
-            "Definicion": "Sb. Ca. Elemento químico de número atómico 20, descuberto no 1808, por H. Davy. É un metal do grupo dos alcalinotérreos. É o metal máis abundante no corpo humano (2%) e forma un 3,6 % da codia terrestre. O calcio natural é unha mestura de seis isótopos Ca-40 (96,94 %), Ca-44 (2,09 %), Ca-42 (0,65 %), e pequenas cantidades de Ca-48, Ca-43, e Ca-46. Coñécense 18 isótopos artificiais. MA. 40,078 u; Pf. 842 ºC; Peb. 1484 °C;  1550 kgm-3.",
-            "Simbolo": "",
+            "Definicion": "Elemento químico de número atómico 20, descuberto no 1808, por H. Davy. É un metal do grupo dos alcalinotérreos. É o metal máis abundante no corpo humano (2%) e forma un 3.6 % da codia terrestre. O calcio natural é unha mestura de seis isótopos Ca-40 (96.94 %), Ca-44 (2.09 %), Ca-42 (0.65 %), e pequenas cantidades de Ca-48, Ca-43, e Ca-46. Coñécense 18 isótopos artificiais. MA. 40.078 u; Pf. 842 ºC; Peb. 1484 °C; $rho$ 1550 kg·m⁻³.",
+            "Simbolo": "Ca",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -36754,12 +36749,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "determinación",
-      "determinación das órbitas",
-      "elementos da súa órbita",
-      "coordenadas",
-      "coordenadas astronómicas",
-      "elementos"
+      "determinación da órbita",
+      "elementos dunha órbita",
+      "coordenadas astronómicas"
     ],
     "acepcions": [
       {
@@ -36836,7 +36828,8 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "derivada"
+      "derivada",
+      "cálculo integral"
     ],
     "acepcions": [
       {
@@ -36845,7 +36838,7 @@
           "gl": {
             "Denominacion": "cálculo diferencial",
             "VarianteXeografica": "",
-            "Definicion": "Rama das matemáticas que trata das cantidades que varían de forma continua en función doutras. O seu problema fundamental é o de atopar a derivada dunha variable con respecto a outra da que é función. V. cálculo integral; derivada.",
+            "Definicion": "Rama das matemáticas que trata das cantidades que varían de forma continua en función doutras. O seu problema fundamental é o de atopar a derivada dunha variable con respecto a outra da que é función.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -36912,7 +36905,9 @@
     "termo": "cálculo estequiométrico",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "estequiometría"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -36920,7 +36915,7 @@
           "gl": {
             "Denominacion": "cálculo estequiométrico",
             "VarianteXeografica": "",
-            "Definicion": "V. estequiometría.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -36988,9 +36983,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "cálculo diferencial",
-      "cálculo",
-      "integración. "
+      "cálculo diferencial"
     ],
     "acepcions": [
       {
@@ -36999,7 +36992,7 @@
           "gl": {
             "Denominacion": "cálculo integral",
             "VarianteXeografica": "",
-            "Definicion": "Rama das matemáticas que ten como problema fundamental o inverso ao do cálculo diferencial, isto é, determinar o valor dunha función dunha variable dada, coñecida a súa derivada. Este proceso chámase integración. V. integral.",
+            "Definicion": "Rama das matemáticas que ten como problema fundamental o inverso ao do cálculo diferencial, isto é, determinar o valor dunha función dunha variable dada, coñecida a súa derivada. Este proceso chámase integración.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -37066,7 +37059,9 @@
     "termo": "cálculo matricial",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "matriz"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -37074,7 +37069,7 @@
           "gl": {
             "Denominacion": "cálculo matricial",
             "VarianteXeografica": "",
-            "Definicion": "V. matriz.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -37141,7 +37136,9 @@
     "termo": "cálculo tensorial",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "tensor"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -37149,7 +37146,7 @@
           "gl": {
             "Denominacion": "cálculo tensorial",
             "VarianteXeografica": "",
-            "Definicion": "V. tensor.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -37217,11 +37214,6 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "ano",
-      "gregoriano",
-      "mes",
-      "xudeo",
-      "musulmán",
       "mes sinódico",
       "ano trópico"
     ],
@@ -37444,7 +37436,6 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "pé de rei",
       "nonius"
     ],
     "acepcions": [
