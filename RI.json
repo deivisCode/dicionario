@@ -37652,13 +37652,11 @@
   },
   {
     "termo": "californio",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "número",
       "número atómico",
-      "Elemento químico",
-      "Elemento",
+      "elemento químico",
       "isótopos"
     ],
     "acepcions": [
@@ -37668,87 +37666,8 @@
           "gl": {
             "Denominacion": "californio",
             "VarianteXeografica": "",
-            "Definicion": "Sb. Cf. Elemento químico de número atómico 98, descuberto no 1950, por S. G. Thompson, K. Street, Jr., A. Ghiorso, e G. T. Seaborg. Todos os seus 20 isótopos coñecidos son radioactivos. Os máis estables son Cf-249, o Cf-250, o Cf-251 e o Cf-252, con vidas medias respectivas de 360, 13, 800 e 2,65 anos. O Cf-252 ten interese médico e industrial como fonte de neutróns. MA. 251,08 u; Pf. 900 ºC;15100 kgm-3.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "calima",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [
-      "inversión",
-      "troposfera",
-      "inversión térmica"
-    ],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "calima",
-            "VarianteXeografica": "",
-            "Definicion": "Turbidez atmosférica que se pode formar cando se dá unha inversión térmica e na troposfera hai presentes fumes, pó e/ou determinados gases.",
-            "Simbolo": "",
+            "Definicion": "Elemento químico de número atómico 98, descuberto no 1950, por S. G. Thompson, K. Street, Jr., A. Ghiorso, e G. T. Seaborg. Todos os seus 20 isótopos coñecidos son radioactivos. Os máis estables son Cf-249, o Cf-250, o Cf-251 e o Cf-252, con vidas medias respectivas de 360, 13, 800 e 2.65 anos. O Cf-252 ten interese médico e industrial como fonte de neutróns. MA. 251.08 u; Pf. 900 ºC; $rho$ 15100 kg·m⁻³.",
+            "Simbolo": "Cf",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -37826,8 +37745,173 @@
           "gl": {
             "Denominacion": "Calisto",
             "VarianteXeografica": "",
-            "Definicion": "Satélite de Xúpiter, descuberto por Galileo Galilei no 1610. É o segundo en tamaño, cun diámetro medio duns 4 800 km, e en masa, cuns 1,07·1023 kg. O seu período orbital é duns 16,689 días terrestres e o período de rotación coincide co anterior (síncrono).",
+            "Definicion": "Satélite de Xúpiter, descuberto por Galileo Galilei no 1610. É o segundo en tamaño, cun diámetro medio duns 4800 km, e en masa, cuns 1.07·10²³ kg. O seu período orbital é duns 16689 días terrestres e o período de rotación coincide co anterior (síncrono).",
             "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
+    "termo": "calixe",
+    "ten_ecuacions": false,
+    "ten_figuras": false,
+    "relacionadas": [
+      "troposfera",
+      "inversión da temperatura"
+    ],
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "calima",
+            "VarianteXeografica": "",
+            "Definicion": "Turbidez atmosférica que se pode formar cando se dá unha inversión térmica e na troposfera hai presentes fumes, po e/ou determinados gases.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
+    "termo": "calor",
+    "ten_ecuacions": true,
+    "ten_figuras": false,
+    "relacionadas": [
+      "sistema",
+      "primeiro principio da termodinámica",
+      "temperatura",
+      "función de estado",
+      "traballo",
+      "radiación",
+      "conducción",
+      "función",
+      "convección",
+      "equivalente mecánico da calor",
+      "enerxía interna"
+    ],
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "calor",
+            "VarianteXeografica": "",
+            "Definicion": "Forma de transferencia de enerxía entre dous sistemas que están a diferente temperatura. No SI mídese en joules, pero está moi estendida a medida en calorías. O primeiro principio da termodinámica amósaa como unha das dúas formas en que se pode transferir enerxía entre sistemas (xunto co traballo), e del dedúcese que, ao igual que o traballo, non é unha función de estado. Existen tres formas principais para transmitir a calor: conducción, convección e radiación.",
+            "Simbolo": "$Q$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -37894,10 +37978,10 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "masa",
       "calor",
       "calor específica",
-      "masa atómica"
+      "masa atómica",
+      "Dulong e Petit, lei de"
     ],
     "acepcions": [
       {
@@ -37906,7 +37990,7 @@
           "gl": {
             "Denominacion": "calor atómica",
             "VarianteXeografica": "",
-            "Definicion": "Producto da calor específica dun sólido monoatómico pola súa masa atómica. De xeito rigoroso habería que falar de calor atómica a volume constante, sen embargo non se especifica porque non se aprecian diferencias importantes noutras condicións debido á pouca dilatación que experimentan os sólidos coa temperatura. V. Dulong e Petit, lei de.",
+            "Definicion": "Producto da calor específica dun sólido monoatómico pola súa masa atómica. De xeito rigoroso habería que falar de calor atómica a volume constante, sen embargo non se especifica porque non se aprecian diferencias importantes noutras condicións debido á pouca dilatación que experimentan os sólidos coa temperatura.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -37971,12 +38055,10 @@
   },
   {
     "termo": "calor específica",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "=C/m",
-      "capacidade calorífica",
-      "capacidade"
+      "capacidade calorífica"
     ],
     "acepcions": [
       {
@@ -37985,8 +38067,8 @@
           "gl": {
             "Denominacion": "calor específica",
             "VarianteXeografica": "",
-            "Definicion": "Sb. ce. Cantidade de calor necesaria por unidade de masa para elevar un grao a temperatura dun corpo. Tamén se pode entender como a capacidade calorífica dun corpo por unidade de masa, ce=C/m. É función da temperatura co cal é preciso coñecer a súa dependencia con esta variable para calcular a calor posta en xogo nun proceso:As súas unidades no SI serán J·kg-1·K-1, pero tamén é moi empregada a cal·g-1·ºC-1. O seu valor é independente da cantidade de substancia considerada, e só depende da súa natureza. Tal como sucede coa capacidade calorífica, empréganse moito os conceptos de calor específica a presión constante, cp, ou a volume constante, cv, definidos respectivamente como;",
-            "Simbolo": "",
+            "Definicion": "Cantidade de calor necesaria por unidade de masa para elevar un grao a temperatura dun corpo. Tamén se pode entender como a capacidade calorífica dun corpo por unidade de masa, $c_e=C\\/m$. É función da temperatura co cal é preciso coñecer a súa dependencia con esta variable para calcular a calor posta en xogo nun proceso: $ Delta Q = m integral_(T_1)^(T_2) c_e (T) d T $ As súas unidades no SI serán J·kg⁻¹·K⁻¹, pero tamén é moi empregada a cal·g⁻¹·ºC⁻¹. O seu valor é independente da cantidade de substancia considerada, e só depende da súa natureza. Tal como sucede coa capacidade calorífica, empréganse moito os conceptos de calor específica a presión constante, $c_p$, ou a volume constante, $c_v$, definidos respectivamente como $ c_p = 1/m ((delta Q)/(partial T))_p; c_v = 1/m ((delta Q)/(partial T))_V $",
+            "Simbolo": "$c_e$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -38054,7 +38136,6 @@
     "ten_figuras": false,
     "relacionadas": [
       "vaporización",
-      "fusión",
       "entalpía",
       "sublimación"
     ],
@@ -38065,8 +38146,8 @@
           "gl": {
             "Denominacion": "calor latente",
             "VarianteXeografica": "",
-            "Definicion": "Sb. L. Calor absorbida ou desprendida cando unha substancia experimenta un cambio de estado a temperatura constante. As de uso máis frecuente son a calor latente de fusión, vaporización e sublimación. Normalmente o proceso transcorre a presión constante, co cal L pódese calcular como a diferencia de entalpía para os estados entre os que se realiza a transición: . Sóese expresar por unidade de masa (J·kg-1, no SI).calor molar Sb. CM. Cantidade de calor que se precisa para incrementar un grao a temperatura dun mol de substanciaExprésase no SI en J·mol-1·K-1; tamén é habitual medila en cal·mol-1·ºC-1.",
-            "Simbolo": "",
+            "Definicion": "Calor absorbida ou desprendida cando unha substancia experimenta un cambio de estado a temperatura constante. As de uso máis frecuente son a calor latente de fusión, vaporización e sublimación. Normalmente o proceso transcorre a presión constante, co cal $L$ pódese calcular como a diferencia de entalpía para os estados entre os que se realiza a transición: $L_(alpha -> beta) = H_beta - H_alpha$. Sóese expresar por unidade de masa (J·kg⁻¹, no SI).",
+            "Simbolo": "$L$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -38129,6 +38210,81 @@
     ]
   },
   {
+    "termo": "calor molar",
+    "relacionadas": [],
+    "ten_ecuacions": true,
+    "ten_figuras": false,
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "calor molar",
+            "Definicion": "Cantidade de calor que se precisa para incrementar un grao a temperatura dun mol de substancia $ C_M = 1/n ((delta Q)/(partial T)). $ Exprésase no SI en J·mol⁻¹·K⁻¹; tamén é habitual medila en cal·mol⁻¹·ºC⁻¹.",
+            "Simbolo": "$C_M$",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "VarianteXeografica": "",
+            "CodLingua": "",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
     "termo": "calor normal de combustión",
     "ten_ecuacions": false,
     "ten_figuras": false,
@@ -38140,9 +38296,11 @@
           "gl": {
             "Denominacion": "calor normal de combustión",
             "VarianteXeografica": "",
-            "Definicion": "V. Entalpía normal de combustión.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "entalpía normal de combustión"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -38215,9 +38373,11 @@
           "gl": {
             "Denominacion": "calor normal de formación",
             "VarianteXeografica": "",
-            "Definicion": "V. Entalpía normal de formación.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "entalpía normal de formación"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -38290,95 +38450,11 @@
           "gl": {
             "Denominacion": "calor normal de reacción",
             "VarianteXeografica": "",
-            "Definicion": "V. Entalpía normal de reacción.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
+            "Sinonimos": [
+              "entalpía normal de reacción"
             ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "calor",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [
-      "sistemas",
-      "primeiro principio da termodinámica",
-      "temperatura",
-      "función de estado.",
-      "primeiro",
-      "traballo",
-      "radiación",
-      "conducción",
-      "función",
-      "convección"
-    ],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "calor",
-            "VarianteXeografica": "",
-            "Definicion": "Sb. Q. Forma de transferencia de enerxía entre dous sistemas que están a diferente temperatura. No SI mídese en joules, pero está moi estendida a medida en calorías. O primeiro principio da termodinámica amósaa como unha das dúas formas en que se pode transferir enerxía entre sistemas (xunto co traballo), e del dedúcese que, ao igual que o traballo, non é unha función de estado. Existen tres formas principais para transmitir a calor: conducción, convección e radiación. V. equivalente mecánico da calor; enerxía interna.",
-            "Simbolo": "",
-            "Sinonimos": [],
             "Fontes": [
               "dicfb"
             ],
@@ -38445,7 +38521,9 @@
     "ten_figuras": false,
     "relacionadas": [
       "calórico",
-      "joules"
+      "joule",
+      "enerxía",
+      "calor"
     ],
     "acepcions": [
       {
@@ -38454,7 +38532,7 @@
           "gl": {
             "Denominacion": "caloría",
             "VarianteXeografica": "",
-            "Definicion": "Cantidade de calor que se precisa para incrementar a temperatura dun gramo de auga dende 14,5ºC a 15,5ºC á presión normal. É unha unidade introducida na época do calórico e que aínda está en uso. Equivale a 4,186 joules. Emprégase moito a quilocaloría na medida do valor enerxético dos alimentos.",
+            "Definicion": "Cantidade de calor que se precisa para incrementar a temperatura dun gramo de auga dende 14.5ºC a 15.5ºC á presión normal. É unha unidade introducida na época do calórico e que aínda está en uso. Equivale a 4.186 joules. Emprégase moito a quilocaloría na medida do valor enerxético dos alimentos.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -38522,8 +38600,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "equivalente",
-      "equivalente mecánico da calor"
+      "equivalente mecánico da calor",
+      "calor",
+      "joule"
     ],
     "acepcions": [
       {
@@ -38599,7 +38678,9 @@
     "termo": "calorimetría",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "calorímetro"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -38607,7 +38688,7 @@
           "gl": {
             "Denominacion": "calorimetría",
             "VarianteXeografica": "",
-            "Definicion": "Parte da termodinámica que ten por obxecto a medida da calor absorbida ou desprendida nun proceso físico, químico ou biolóxico e o intercambio de calor entre corpos. V. calorímetro.",
+            "Definicion": "Parte da termodinámica que ten por obxecto a medida da calor absorbida ou desprendida nun proceso físico, químico ou biolóxico e o intercambio de calor entre corpos.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -38672,16 +38753,12 @@
   },
   {
     "termo": "calorímetro",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "calores",
-      "vasos calorimétricos",
       "equilibrio térmico",
-      "bomba",
-      "calores específicas",
-      "equivalente",
-      "calorimétrica",
+      "bomba calorimétrica",
+      "calor específica",
       "equilibrio",
       "equivalente en auga do calorímetro"
     ],
@@ -38692,7 +38769,7 @@
           "gl": {
             "Denominacion": "calorímetro",
             "VarianteXeografica": "",
-            "Definicion": "Aparello illado termicamente do exterior empregado principalmente para medir calores específicas. Consta de dous recipientes, chamados vasos calorimétricos, colocados un dentro do outro, entre os cales se introduce un material illante, co obxecto de reducir ao máximo os intercambios de calor co exterior. No recipiente interior, e a través dunha tapa, introdúcese un termómetro, para controlar a temperatura do vaso, e un axitador mecánico, para favorecer a mestura entre os medios quente e frío e acelerar así o proceso de chegada ao equilibrio térmico. Nun proceso de medida moi habitual introdúcese unha cantidade coñecida de auga m1 a unha temperatura inicial t1 e, a continuación, un corpo de masa m2 á temperatura t2; péchase o calorímetro, axítase ben e agárdase ata acadar o equilibrio térmico, cando a temperatura que marque o termómetro sexa constante. Facendo uso da ecuación de transferencia da calor, podemos calcular a calor específica do corpo aplicandoonde E representa o equivalente en auga do calorímetro e dá conta da calor absorbida polos distintos elementos que forman o calorímetro. Unha variación máis sofisticada do calorímetro constitúea a bomba calorimétrica.",
+            "Definicion": "Aparello illado termicamente do exterior empregado principalmente para medir calores específicas. Consta de dous recipientes, chamados vasos calorimétricos, colocados un dentro do outro, entre os cales se introduce un material illante, co obxecto de reducir ao máximo os intercambios de calor co exterior. No recipiente interior, e a través dunha tapa, introdúcese un termómetro, para controlar a temperatura do vaso, e un axitador mecánico, para favorecer a mestura entre os medios quente e frío e acelerar así o proceso de chegada ao equilibrio térmico. Nun proceso de medida moi habitual introdúcese unha cantidade coñecida de auga $m_1$ a unha temperatura inicial $t_1$ e, a continuación, un corpo de masa $m_2$ á temperatura $t_2$; péchase o calorímetro, axítase ben e agárdase ata acadar o equilibrio térmico, cando a temperatura que marque o termómetro sexa constante, $t$. Facendo uso da ecuación de transferencia da calor, podemos calcular a calor específica do corpo aplicando $ c_#[corpo] = ((m_1 + E)c_#[auga] abs(t-t_1))/(m_2 abs(t-t_1)) $ onde $E$ representa o equivalente en auga do calorímetro e dá conta da calor absorbida polos distintos elementos que forman o calorímetro. Unha variación máis sofisticada do calorímetro constitúea a bomba calorimétrica.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -38757,10 +38834,9 @@
   },
   {
     "termo": "Callendar, ecuación de estado de",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "ecuación",
       "ecuación de estado"
     ],
     "acepcions": [
@@ -38770,7 +38846,7 @@
           "gl": {
             "Denominacion": "Callendar, ecuación de estado de",
             "VarianteXeografica": "",
-            "Definicion": "Expresión da ecuación de estado dos gases modificada, aplicable ao vapor de auga para temperaturas moi superiores á de ebulición pero inferiores ao seu valor críticoonde a e b son constantes.",
+            "Definicion": "Expresión da ecuación de estado dos gases modificada, aplicable ao vapor de auga para temperaturas moi superiores á de ebulición pero inferiores ao seu valor crítico $ V-b = (R T)/P - a/(T^(10\\/3)) $ onde a e b son constantes.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -38913,10 +38989,11 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Detector",
-      "Detector de partículas",
-      "campos",
-      "campos magnéticos"
+      "detector de partículas",
+      "campo magnético",
+      "cámara de néboa",
+      "cámara de chispas",
+      "cámara de ionización"
     ],
     "acepcions": [
       {
@@ -38925,7 +39002,7 @@
           "gl": {
             "Denominacion": "cámara de burbullas",
             "VarianteXeografica": "",
-            "Definicion": "Detector de partículas que consiste nunha cámara chea dun líquido próximo a súa temperatura de ebulición. Pouco antes de que penetren nela as partículas, redúcese a presión na cámara. Esta reducción de presión fai que a temperatura de ebulición diminúa e se formen burbullas entorno aos ións que deixan, ao seu paso, as partículas que penetran na cámara. As burbullas permiten visualizar ou fotografar as traxectorias das partículas. Combínanse con frecuencia con campos magnéticos que curvan as traxectorias das partículas permitindo obter mais información delas. V. cámara de néboa; cámara de chispas; cámara de ionización.",
+            "Definicion": "Detector de partículas que consiste nunha cámara chea dun líquido próximo a súa temperatura de ebulición. Pouco antes de que penetren nela as partículas, redúcese a presión na cámara. Esta reducción de presión fai que a temperatura de ebulición diminúa e se formen burbullas entorno aos ións que deixan, ao seu paso, as partículas que penetran na cámara. As burbullas permiten visualizar ou fotografar as traxectorias das partículas. Combínanse con frecuencia con campos magnéticos que curvan as traxectorias das partículas permitindo obter mais información delas.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -38993,10 +39070,10 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Detector",
       "diferencia de potencial",
-      "Detector de partículas",
-      "diferencia"
+      "detector de partículas",
+      "cámara de burbullas",
+      "cámara de ionización"
     ],
     "acepcions": [
       {
@@ -39005,7 +39082,7 @@
           "gl": {
             "Denominacion": "cámara de chispas",
             "VarianteXeografica": "",
-            "Definicion": "Detector de partículas consistente nunha cámara que ten varias placas paralelas cargadas alternativamente con cargas opostas. Entre cada dúas placas a diferencia de potencial é de varios miles de volts. As partículas que penetran na cámara ionizan o gas que hai nela o que produce una chispa entre as placas que permite seguir a traxectoria da partícula. V. cámara de burbullas; cámara de ionización.",
+            "Definicion": "Detector de partículas consistente nunha cámara que ten varias placas paralelas cargadas alternativamente con cargas opostas. Entre cada dúas placas a diferencia de potencial é de varios miles de volts. As partículas que penetran na cámara ionizan o gas que hai nela o que produce una chispa entre as placas que permite seguir a traxectoria da partícula.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39073,10 +39150,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Detector de partículas",
+      "detector de partículas",
       "radiación ionizante",
-      "radiación",
-      "contadores"
+      "Geiger, contador"
     ],
     "acepcions": [
       {
@@ -39085,7 +39161,7 @@
           "gl": {
             "Denominacion": "cámara de ionización",
             "VarianteXeografica": "",
-            "Definicion": "Detector de partículas consistente nunha cámara que encerra un gas e dous electrodos. Cando penetra nela radiación ionizante, o gas ionízase e circula unha corrente entre os electrodos. Os contadores son cámaras modificadas para a detección de partículas soltas. V. contador Geiger.",
+            "Definicion": "Detector de partículas consistente nunha cámara que encerra un gas e dous electrodos. Cando penetra nela radiación ionizante, o gas ionízase e circula unha corrente entre os electrodos. Os contadores son cámaras modificadas para a detección de partículas soltas.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39153,10 +39229,10 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Detector",
-      "Detector de partículas",
-      "campos",
-      "campos magnéticos"
+      "detector de partículas",
+      "campo magnético",
+      "cámara de burbullas",
+      "aceleradores de partículas"
     ],
     "acepcions": [
       {
@@ -39165,7 +39241,7 @@
           "gl": {
             "Denominacion": "cámara de néboa",
             "VarianteXeografica": "",
-            "Definicion": "Detector de partículas que consiste nunha cámara chea de aire saturado de vapor de auga. Dispón dun pistón que pode reducir a presión de forma rápida. A baixada de temperatura conseguinte fai que o aire se sobresature. Cando nestas condicións penetra na cámara unha partícula cargada, vai deixando tras de si unha traxectoria de ións que actúan como núcleos de condensación permitindo a súa visualización ou rexistro fotográfico. Con frecuencia atópanse situadas no interior de campos magnéticos que curvan a traxectoria das partículas cargadas permitindo obter mais información. É tamén chamada cámara Wilson, en lembranza do seu inventor o físico C. T. R. Wilson (1869-1959). Noutras cámaras de néboa o vapor difúndese dende unha superficie quente a outra fría, sen necesidade de émbolo. V. cámara de burbullas; aceleradores de partículas.",
+            "Definicion": "Detector de partículas que consiste nunha cámara chea de aire saturado de vapor de auga. Dispón dun pistón que pode reducir a presión de forma rápida. A baixada de temperatura conseguinte fai que o aire se sobresature. Cando nestas condicións penetra na cámara unha partícula cargada, vai deixando tras de si unha traxectoria de ións que actúan como núcleos de condensación permitindo a súa visualización ou rexistro fotográfico. Con frecuencia atópanse situadas no interior de campos magnéticos que curvan a traxectoria das partículas cargadas permitindo obter mais información. É tamén chamada cámara Wilson, en lembranza do seu inventor o físico C. T. R. Wilson (1869-1959). Noutras cámaras de néboa o vapor difúndese dende unha superficie quente a outra fría, sen necesidade de émbolo.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39232,10 +39308,7 @@
     "termo": "cámara escura",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [
-      "Cámara",
-      "Cámara estenoscópica"
-    ],
+    "relacionadas": [],
     "acepcions": [
       {
         "areas": [],
@@ -39243,9 +39316,11 @@
           "gl": {
             "Denominacion": "cámara escura",
             "VarianteXeografica": "",
-            "Definicion": "Cámara estenoscópica.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "cámara estenoscópica"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -39318,7 +39393,7 @@
           "gl": {
             "Denominacion": "cámara estenoscópica",
             "VarianteXeografica": "",
-            "Definicion": "En fotografía, caixa na que se forma a imaxe dun obxecto ao pasar a luz ao través dun pequeno buraco, debido a que esta se move en liña recta.0figura0.",
+            "Definicion": "En fotografía, caixa na que se forma a imaxe dun obxecto ao pasar a luz ao través dun pequeno buraco, debido a que esta se move en liña recta. #figure(image(\"/figuras/camara_estenoscopica.svg\"))",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39385,7 +39460,9 @@
     "termo": "cámara magnética toroidal",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "confinamento magnético"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -39393,9 +39470,11 @@
           "gl": {
             "Denominacion": "cámara magnética toroidal",
             "VarianteXeografica": "",
-            "Definicion": "V. tokamak; confinamento magnético.",
+            "Definicion": "",
             "Simbolo": "",
-            "Sinonimos": [],
+            "Sinonimos": [
+              "tokamak"
+            ],
             "Fontes": [
               "dicfb"
             ],
@@ -39462,7 +39541,8 @@
     "ten_figuras": false,
     "relacionadas": [
       "paralaxe",
-      "obxectivo"
+      "obxectivo",
+      "fotografía"
     ],
     "acepcions": [
       {
@@ -39471,7 +39551,7 @@
           "gl": {
             "Denominacion": "cámara reflex",
             "VarianteXeografica": "",
-            "Definicion": "Cámara fotográfica dotada dun sistema visor que, mediante un sistema de espellos, permite ver a imaxe tal como se forma no obxectivo da cámara, evitando os erros de paralaxe. V. fotografía.",
+            "Definicion": "Cámara fotográfica dotada dun sistema visor que, mediante un sistema de espellos, permite ver a imaxe tal como se forma no obxectivo da cámara, evitando os erros de paralaxe.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [

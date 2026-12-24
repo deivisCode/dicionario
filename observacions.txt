@@ -11,7 +11,8 @@ Termos concretos:
 - 'intensidade' non está
 - 'portador de carga' non está
 - 'integral' non está
-- 'pé de rei'
+- 'pé de rei' non está
+- 'fusión' non está (sublimación/ebulición)
 
 Notas xerais:
 - Hai termos que están no dicionario real e non nos DOCX
