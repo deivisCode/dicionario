@@ -41081,29 +41081,26 @@
   },
   {
     "termo": "campo magnético",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "cargas",
-      "campos eléctricos",
-      "campos",
+      "campo eléctrico",
+      "campo vectorial",
+      "campo conservativo",
       "intensidade de campo magnético",
       "inducción magnética",
       "tesla",
       "densidade de fluxo magnético",
       "permeabilidade",
-      "cargas eléctricas",
+      "carga eléctrica",
       "permeabilidade magnética",
-      "correntes eléctricas) ",
-      "conservativo",
+      "corrente eléctrica",
       "gauss",
-      "intensidade",
       "inducción",
-      "Lorentz",
-      "correntes",
-      "imáns",
-      "Campo vectorial",
-      "Campo"
+      "imán",
+      "Lorentz, lei de",
+      "Biot-Savart, lei de",
+      "Ampère, lei de"
     ],
     "acepcions": [
       {
@@ -41112,7 +41109,7 @@
           "gl": {
             "Denominacion": "campo magnético",
             "VarianteXeografica": "",
-            "Definicion": "Campo vectorial non conservativo orixinado pola presencia de imáns, cargas eléctricas en movemento (correntes eléctricas) ou campos eléctricos variables. Para caracterizar o campo magnético emprégase a densidade de fluxo magnético ou inducción magnética, e a intensidade de campo magnético,.A inducción magnética pode definirse a partir da lei de Lorentz e a súa unidade no SI é o tesla (T), aínda que tamén é moi usado o gauss (G). A intensidade de campo magnético e a inducción magnética están relacionadas porsendo a permeabilidade magnética do medio. V. Biot-Savart, lei de; Ampere, lei de.",
+            "Definicion": "Campo vectorial non conservativo orixinado pola presencia de imáns, cargas eléctricas en movemento (correntes eléctricas) ou campos eléctricos variables. Para caracterizar o campo magnético emprégase a densidade de fluxo magnético ou inducción magnética $arrow(B)$, e a intensidade de campo magnético, $arrow(H)$. A inducción magnética pode definirse a partir da lei de Lorentz e a súa unidade no SI é o tesla ($T$), aínda que tamén é moi usado o gauss ($G$). A intensidade de campo magnético e a inducción magnética están relacionadas porsendo a permeabilidade magnética do medio.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -41180,8 +41177,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo magnético",
-      "Campo"
+      "campo magnético",
+      "Maxwell, ecuacións de",
+      "Ampère-Maxwell, lei de"
     ],
     "acepcions": [
       {
@@ -41190,7 +41188,7 @@
           "gl": {
             "Denominacion": "campo magnético inducido",
             "VarianteXeografica": "",
-            "Definicion": "Campo magnético debido á existencia dun campo eléctrico variable co tempo. V. Maxwell, ecuacións de; Ampere-Maxwell, lei de.",
+            "Definicion": "Campo magnético debido á existencia dun campo eléctrico variable co tempo.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -41257,7 +41255,9 @@
     "termo": "campo magnético terrestre",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "xeomagnetismo"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -41265,7 +41265,7 @@
           "gl": {
             "Denominacion": "campo magnético terrestre",
             "VarianteXeografica": "",
-            "Definicion": "V. Xeomagnetismo.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -41333,8 +41333,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo magnético",
-      "Campo"
+      "campo magnético"
     ],
     "acepcions": [
       {
@@ -41411,7 +41410,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo vectorial"
+      "campo vectorial"
     ],
     "acepcions": [
       {
@@ -41488,12 +41487,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "campo",
       "campo magnético",
-      "correntes eléctricas",
-      "Campo",
-      "Campo vectorial",
-      "correntes"
+      "corrente eléctrica",
+      "campo vectorial"
     ],
     "acepcions": [
       {
@@ -41570,8 +41566,7 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo",
-      "Campo vectorial"
+      "campo vectorial"
     ],
     "acepcions": [
       {
@@ -41648,10 +41643,12 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
+      "campo",
       "campo de forzas",
-      "liñas",
       "liñas de campo",
-      "de forza"
+      "diverxencia",
+      "rotacional",
+      "gradiente"
     ],
     "acepcions": [
       {
@@ -41660,7 +41657,7 @@
           "gl": {
             "Denominacion": "campo vectorial",
             "VarianteXeografica": "",
-            "Definicion": "Campo no que a magnitude característica é unha magnitude vectorial como, p.e, os campos de forzas típicos (gravitatorio, electrostático ou magnético) ou os campos de velocidade definidos sobre un fluído en movemento, etc. Represéntase mediante as chamadas liñas de campo, curvas tanxentes ao vector campo en cada punto. Se a propiedade vectorial en cuestión é a forza, entón temos un campo de forzas definido polas liñas de forza. V. diverxencia, rotacional, gradiente.",
+            "Definicion": "Campo no que a magnitude característica é unha magnitude vectorial como, p.e, os campos de forzas típicos (gravitatorio, electrostático ou magnético) ou os campos de velocidade definidos sobre un fluído en movemento, etc. Represéntase mediante as chamadas liñas de campo, curvas tanxentes ao vector campo en cada punto. Se a propiedade vectorial en cuestión é a forza, entón temos un campo de forzas definido polas liñas de forza.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
