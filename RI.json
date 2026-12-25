@@ -39384,7 +39384,7 @@
   {
     "termo": "cámara estenoscópica",
     "ten_ecuacions": false,
-    "ten_figuras": false,
+    "ten_figuras": true,
     "relacionadas": [],
     "acepcions": [
       {
@@ -39536,7 +39536,7 @@
     ]
   },
   {
-    "termo": "cámara reflex",
+    "termo": "cámara réflex",
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
@@ -39549,294 +39549,9 @@
         "areas": [],
         "lingua": {
           "gl": {
-            "Denominacion": "cámara reflex",
+            "Denominacion": "cámara réflex",
             "VarianteXeografica": "",
             "Definicion": "Cámara fotográfica dotada dun sistema visor que, mediante un sistema de espellos, permite ver a imaxe tal como se forma no obxectivo da cámara, evitando os erros de paralaxe.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "camiño óptico",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [
-      "campo vectorial",
-      "campo escalar ",
-      "índice de refracción",
-      "campo electrostático",
-      "campo",
-      "campo gravitatorio",
-      "índice",
-      "campo magnético,"
-    ],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "camiño óptico",
-            "VarianteXeografica": "",
-            "Definicion": "Sb. L. Concepto empregado en óptica que se define como o producto do camiño xeométrico que percorre un raio de luz polo índice de refracción, n, do medio no que se propaga,.campo 1. Rexión do espazo na que os puntos posúen a propiedade de serlles asignable o valor dunha determinada magnitude característica. A natureza da magnitude característica permite definir diferentes tipos de campos: campo escalar ou  campo vectorial, campo gravitatorio, campo electrostático, campo magnético, etc.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      },
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "camiño óptico",
-            "VarianteXeografica": "",
-            "Definicion": "Función ou conxunto de funcións, variables ou non coa posición e/ou co tempo, que dan as distribucións dos valores dunha magnitude para un determinado sistema de coordenadas.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      },
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "camiño óptico",
-            "VarianteXeografica": "",
-            "Definicion": "Ángulo subtendido por un obxecto que ten como vértice o punto nodal dun sistema óptico.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      },
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "camiño óptico",
-            "VarianteXeografica": "",
-            "Definicion": "En informática, subconxunto de información.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39904,15 +39619,11 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "primeira orde",
       "solidificación",
-      "fusión",
       "vaporización",
-      "fases",
+      "transición de fase",
       "sublimación",
-      "progresivo",
-      "segunda orde",
-      "regresivo "
+      "calor latente"
     ],
     "acepcions": [
       {
@@ -39921,7 +39632,365 @@
           "gl": {
             "Denominacion": "cambio de estado",
             "VarianteXeografica": "",
-            "Definicion": "Paso que experimenta a materia dun estado físico (sólido, líquido ou gas) a outro. Ten lugar a temperatura constante e implica un desprendemento ou unha absorción de enerxía segundo sexa regresivo (solidificación, licuefacción e condensación) ou progresivo (fusión, vaporización e sublimación) respectivamente (V. calor latente). Distínguense os cambios de estado de primeira orde e segunda orde nos que a entropía e a densidade das fases en transición experimentan cambios bruscos ou suaves respectivamente.",
+            "Definicion": "Paso que experimenta a materia dun estado físico (sólido, líquido ou gas) a outro. Ten lugar a temperatura constante e implica un desprendemento ou unha absorción de enerxía segundo sexa regresivo (solidificación, licuefacción e condensación) ou progresivo (fusión, vaporización e sublimación) respectivamente. Distínguense os cambios de estado de primeira orde e segunda orde nos que a entropía e a densidade das fases en transición experimentan cambios bruscos ou suaves respectivamente.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      }
+    ]
+  },
+  {
+    "termo" : "camiño óptico",
+    "relacionadas" : [
+      "índice de refracción"
+    ],
+    "ten_ecuacions" : true,
+    "ten_figuras" : false,
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion"          : "camiño óptico",
+            "Definicion"            : "Concepto empregado en óptica que se define como o producto do camiño xeométrico que percorre un raio de luz $l$ polo índice de refracción, $n$, do medio no que se propaga, $L = n dot l$.",
+            "Simbolo"               : "$L$",
+            "Sinonimos"             : [],
+            "Fontes"                : ["dicfb"],
+            "Feminino"              : "",
+            "Xenero"                : "",
+            "Numero"                : "",
+            "TipoDenominacion"      : "",
+            "ValorNormativo"        : "",
+            "ClasePalabra"          : "",
+            "Rexistro"              : "",
+            "TipoAbreviacion"       : "",
+            "VarianteXeografica"    : "",
+            "CodLingua"             : "GL",
+            "AtributoTemporal"      : "",
+            "AtributoPropiedade"    : "",
+            "AtributoPlanificacion" : ""
+          },
+          "es": {
+            "Denominacion"          : "",
+            "Definicion"            : "",
+            "Simbolo"               : "",
+            "Sinonimos"             : [],
+            "Fontes"                : [],
+            "Feminino"              : "",
+            "Xenero"                : "",
+            "Numero"                : "",
+            "TipoDenominacion"      : "",
+            "ValorNormativo"        : "",
+            "ClasePalabra"          : "",
+            "Rexistro"              : "",
+            "TipoAbreviacion"       : "",
+            "VarianteXeografica"    : "",
+            "CodLingua"             : "",
+            "AtributoTemporal"      : "",
+            "AtributoPropiedade"    : "",
+            "AtributoPlanificacion" : ""
+          },
+          "en": {
+            "Denominacion"          : "",
+            "Definicion"            : "",
+            "Simbolo"               : "",
+            "Sinonimos"             : [],
+            "Fontes"                : [],
+            "Feminino"              : "",
+            "Xenero"                : "",
+            "Numero"                : "",
+            "TipoDenominacion"      : "",
+            "ValorNormativo"        : "",
+            "ClasePalabra"          : "",
+            "Rexistro"              : "",
+            "TipoAbreviacion"       : "",
+            "VarianteXeografica"    : "",
+            "CodLingua"             : "",
+            "AtributoTemporal"      : "",
+            "AtributoPropiedade"    : "",
+            "AtributoPlanificacion" : ""
+          }
+        }
+      }
+    ]
+  },
+  {
+    "termo": "campo",
+    "ten_ecuacions": false,
+    "ten_figuras": false,
+    "relacionadas": [
+      "campo vectorial",
+      "campo escalar",
+      "campo electrostático",
+      "campo gravitatorio",
+      "campo magnético",
+      "campo central"
+    ],
+    "acepcions": [
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "campo",
+            "VarianteXeografica": "",
+            "Definicion": "Rexión do espazo na que os puntos posúen a propiedade de serlles asignable o valor dunha determinada magnitude característica. A natureza da magnitude característica permite definir diferentes tipos de campos: campo escalar ou  campo vectorial, campo gravitatorio, campo electrostático, campo magnético, etc.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      },
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "campo",
+            "VarianteXeografica": "",
+            "Definicion": "Función ou conxunto de funcións, variables ou non coa posición e/ou co tempo, que dan as distribucións dos valores dunha magnitude para un determinado sistema de coordenadas.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      },
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "campo",
+            "VarianteXeografica": "",
+            "Definicion": "Ángulo subtendido por un obxecto que ten como vértice o punto nodal dun sistema óptico.",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [
+              "dicfb"
+            ],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "GL",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "en": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "EN",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          },
+          "es": {
+            "Denominacion": "",
+            "VarianteXeografica": "",
+            "Definicion": "",
+            "Simbolo": "",
+            "Sinonimos": [],
+            "Fontes": [],
+            "Feminino": "",
+            "Xenero": "",
+            "Numero": "",
+            "TipoDenominacion": "",
+            "ValorNormativo": "",
+            "ClasePalabra": "",
+            "Rexistro": "",
+            "TipoAbreviacion": "",
+            "CodLingua": "ES",
+            "AtributoTemporal": "",
+            "AtributoPropiedade": "",
+            "AtributoPlanificacion": ""
+          }
+        }
+      },
+      {
+        "areas": [],
+        "lingua": {
+          "gl": {
+            "Denominacion": "campo",
+            "VarianteXeografica": "",
+            "Definicion": "En informática, subconxunto de información.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -39989,7 +40058,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo vectorial"
+      "campo vectorial",
+      "campo gravitatorio",
+      "campo electrostático"
     ],
     "acepcions": [
       {
@@ -39998,7 +40069,7 @@
           "gl": {
             "Denominacion": "campo central",
             "VarianteXeografica": "",
-            "Definicion": "Campo vectorial no que os vectores representativos están contidos en rectas que se cortan nun punto como, p.e., os campos gravitatorio ou electrostático creados, respectivamente, por masas ou cargas puntuais.",
+            "Definicion": "Campo vectorial no que os vectores representativos están contidos en rectas que se cortan nun punto como, por exemplo, os campos gravitatorio ou electrostático creados, respectivamente, por masas ou cargas puntuais.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40063,14 +40134,15 @@
   },
   {
     "termo": "campo conservativo",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "irrotacional",
+      "fluxo irrotacional",
       "potencial",
       "traballo",
-      "Campo",
-      "Campo vectorial"
+      "campo",
+      "campo vectorial",
+      "circulación dun vector"
     ],
     "acepcions": [
       {
@@ -40079,7 +40151,7 @@
           "gl": {
             "Denominacion": "campo conservativo",
             "VarianteXeografica": "",
-            "Definicion": "Campo vectorial no que o vector que o caracteriza, , pode relacionarse cunha magnitude escalar , denominada potencial, a través da expresión . No caso dun campo conservativo cúmprense unha serie de relacións matemáticas como por exemplo queNo caso particular de que a magnitude que caracteriza o campo sexa unha forza, o valor desta integral indica que o traballo ao longo dun camiño pechado é nulo. De igual xeito tamén se pode dicir que un campo conservativo é irrotacional, é dicir:. V. circulación dun vector.",
+            "Definicion": "Campo vectorial no que o vector que o caracteriza, $arrow(E)$, pode relacionarse cunha magnitude escalar $phi.alt$, denominada potencial, a través da expresión $arrow(E) = - #[grad]wj(phi.alt)$. No caso dun campo conservativo cúmprense unha serie de relacións matemáticas como por exemplo que $ integral.cont arrow(E) d arrow(r) = 0 $ No caso particular de que a magnitude que caracteriza o campo sexa unha forza, o valor desta integral indica que o traballo ao longo dun camiño pechado é nulo. De igual xeito tamén se pode dicir que un campo conservativo é irrotacional, é dicir: $#[rot]wj(arrow(E)) = 0$.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40148,9 +40220,8 @@
     "ten_figuras": false,
     "relacionadas": [
       "campo",
-      "campo eléctrico.",
-      "campo gravitatorio",
-      "Campo"
+      "campo electrostático",
+      "campo gravitatorio"
     ],
     "acepcions": [
       {
@@ -40227,13 +40298,14 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
+      "campo",
       "potencial",
-      "ecuación de Schrödinger",
-      "mecánica",
+      "Schrödinger, ecuación de",
       "mecánica cuántica",
-      "Schrödinger",
       "función de onda",
-      "función"
+      "condición de normalización",
+      "intensidade de campo de materia",
+      "densidade de probabilidade"
     ],
     "acepcions": [
       {
@@ -40242,7 +40314,7 @@
           "gl": {
             "Denominacion": "campo de materia",
             "VarianteXeografica": "",
-            "Definicion": "En mecánica cuántica, expresión empregada para describir o estado dunha partícula que se atopa ligada a un potencial, obrigada a moverse nunha rexión (como un electrón nun átomo), e que se obtén como solución da ecuación de Schrödinger. Para algúns autores, expresión da función de onda que se obtén como solución da ecuación de Schrödinger dependente do tempo. V. condición de normalización; intensidade do campo de materia; densidade de probabilidade; probabilismo.",
+            "Definicion": "En mecánica cuántica, expresión empregada para describir o estado dunha partícula que se atopa ligada a un potencial, obrigada a moverse nunha rexión (como un electrón nun átomo), e que se obtén como solución da ecuación de Schrödinger. Para algúns autores, expresión da función de onda que se obtén como solución da ecuación de Schrödinger dependente do tempo.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40307,23 +40379,18 @@
   },
   {
     "termo": "campo eléctrico",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
       "potencial eléctrico",
       "liñas de campo",
-      "superficies equipotenciais",
+      "superficie equipotencial",
       "potencial",
-      "cargas",
-      "campos magnéticos",
-      "intensidade",
-      "campos",
+      "campo magnético",
       "intensidade de campo eléctrico",
-      "superficies",
-      "Campo vectorial",
-      "Campo",
-      "cargas eléctricas",
-      "liñas"
+      "campo vectorial",
+      "campo",
+      "carga eléctrica"
     ],
     "acepcions": [
       {
@@ -40332,7 +40399,7 @@
           "gl": {
             "Denominacion": "campo eléctrico",
             "VarianteXeografica": "",
-            "Definicion": "Campo vectorial que existe nunha rexión do espazo na que aparecen forzas sobre as cargas eléctricas cando estas se sitúan en repouso nela. É debido á presencia de cargas eléctricas ou campos magnéticos variables co tempo. Caracterízase en cada punto mediante a intensidade de campo eléctrico, definida como a forza,, que aparecería en dito punto sobre unha unidade de carga positiva, q, nel situada Outra forma de caracterizar o campo eléctrico é mediante o potencial eléctrico, que se define, en cada punto, como a enerxía eléctrica que tería a unidade de carga positiva nese punto. Para visualizar o campo utilízanse as liñas de campo e as superficies equipotenciais.",
+            "Definicion": "Campo vectorial que existe nunha rexión do espazo na que aparecen forzas sobre as cargas eléctricas cando estas se sitúan en repouso nela. É debido á presencia de cargas eléctricas ou campos magnéticos variables co tempo. Caracterízase en cada punto mediante a intensidade de campo eléctrico $arrow(E)$, definida como a forza, $arrow(F)$, que aparecería en dito punto sobre unha unidade de carga positiva, $q$, nel situada, $ arrow(E) = arrow(F)/q. $ Outra forma de caracterizar o campo eléctrico é mediante o potencial eléctrico, que se define, en cada punto, como a enerxía eléctrica que tería a unidade de carga positiva nese punto. Para visualizar o campo utilízanse as liñas de campo e as superficies equipotenciais.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40400,10 +40467,9 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo",
       "campo magnético",
-      "campo",
-      "Campo eléctrico"
+      "campo eléctrico",
+      "Henry-Faraday, lei de"
     ],
     "acepcions": [
       {
@@ -40412,7 +40478,7 @@
           "gl": {
             "Denominacion": "campo eléctrico inducido",
             "VarianteXeografica": "",
-            "Definicion": "Campo eléctrico debido á existencia dun campo magnético variable co tempo. V. Henry-Faraday, lei de.",
+            "Definicion": "Campo eléctrico debido á existencia dun campo magnético variable co tempo.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40479,7 +40545,9 @@
     "termo": "campo electromagnético",
     "ten_ecuacions": false,
     "ten_figuras": false,
-    "relacionadas": [],
+    "relacionadas": [
+      "electromagnetismo"
+    ],
     "acepcions": [
       {
         "areas": [],
@@ -40487,7 +40555,7 @@
           "gl": {
             "Denominacion": "campo electromagnético",
             "VarianteXeografica": "",
-            "Definicion": "V. electromagnetismo.",
+            "Definicion": "",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40552,14 +40620,12 @@
   },
   {
     "termo": "campo electrostático",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "Campo ",
-      "conservativo",
+      "campo conservativo",
       "permitividade",
-      "Campo",
-      "Coulomb"
+      "Coulomb, lei de"
     ],
     "acepcions": [
       {
@@ -40568,7 +40634,7 @@
           "gl": {
             "Denominacion": "campo electrostático",
             "VarianteXeografica": "",
-            "Definicion": "Campo eléctrico conservativo debido a cargas eléctricas en repouso. Se o campo eléctrico é debido á presencia dunha carga puntual q, a intensidade de campo virá dada, segundo a lei de Coulomb, por   sendo r a distancia que separa a carga do punto, a permitividade do baleiro e un vector unitario na dirección carga-punto e sentido da carga ao punto se a carga é positiva e oposto no caso contrario.",
+            "Definicion": "Campo eléctrico conservativo debido a cargas eléctricas en repouso. Se o campo eléctrico é debido á presencia dunha carga puntual $q$, a intensidade de campo $arrow(E)$ virá dada, segundo a lei de Coulomb, por $ arrow(E) = 1/(4 pi epsilon_0) q/(r^2) arrow(u)_r $ sendo $r$ a distancia que separa a carga do punto, $epsilon_0$ a permitividade do baleiro e $arrow(u)_r$ un vector unitario na dirección carga-punto e sentido da carga ao punto se a carga é positiva e oposto no caso contrario.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -40636,13 +40702,12 @@
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
-      "cotas",
+      "campo",
+      "cota",
       "liñas de nivel",
-      "isóbaras",
+      "isóbara",
       "gradiente",
-      "Campo",
-      "función escalar",
-      "función"
+      "función escalar"
     ],
     "acepcions": [
       {
@@ -40791,21 +40856,16 @@
   },
   {
     "termo": "campo gravitatorio",
-    "ten_ecuacions": false,
+    "ten_ecuacions": true,
     "ten_figuras": false,
     "relacionadas": [
-      "de campo gravitatorio",
-      "interacción",
-      "potencial gravitatorio V",
+      "masa gravitatoria",
+      "intensidade de campo gravitatorio",
+      "potencial gravitatorio",
       "potencial",
       "constante de gravitación universal",
-      "intensidade",
-      "interacción gravitatoria",
       "axente do campo",
-      "masas",
-      "axente",
-      "masas gravitatorias",
-      "constante"
+      "lei da gravitación universal"
     ],
     "acepcions": [
       {
@@ -40814,8 +40874,8 @@
           "gl": {
             "Denominacion": "campo gravitatorio",
             "VarianteXeografica": "",
-            "Definicion": "Sb. . Campo no que a magnitude característica define a interacción gravitatoria entre dúas masas gravitatorias, a axente do campo e a masa testemuña que, por convención, é a unidade de masa.",
-            "Simbolo": "",
+            "Definicion": "Campo no que a magnitude característica define a interacción gravitatoria entre dúas masas gravitatorias, a axente do campo e a masa testemuña que, por convención, é a unidade de masa.",
+            "Simbolo": "$arrow(g)$",
             "Sinonimos": [],
             "Fontes": [
               "dicfb"
@@ -40881,7 +40941,7 @@
           "gl": {
             "Denominacion": "campo gravitatorio",
             "VarianteXeografica": "",
-            "Definicion": "Rexión do espazo que rodea a un corpo con masa. O campo gravitatorio vén caracterizado por dúas magnitudes: a intensidade de campo gravitatorio e o potencial gravitatorio V. Para o caso dunha masa puntual, M, ou no exterior dun corpo perfectamente esférico e de igual masa, nun punto situado a unha distancia r (da masa puntual ou do centro do corpo esférico) veñen dados, respectivamente, polas ecuaciónssendo G a chamada constante de gravitación universal que, no SI, ten un valor de 6,672·10-11 Nm2kg-2. O vector  é un vector unitario na dirección da recta que une os dous puntos (masa axente do campo e punto onde se define o mesmo), indicando o signo negativo que a forza intercambiada será sempre atractiva. V. lei da gravitación universal.",
+            "Definicion": "Rexión do espazo que rodea a un corpo con masa. O campo gravitatorio vén caracterizado por dúas magnitudes: a intensidade de campo gravitatorio $arrow(g)$ e o potencial gravitatorio $V$. Para o caso dunha masa puntual, $M$, ou no exterior dun corpo perfectamente esférico e de igual masa, nun punto situado a unha distancia $r$ (da masa puntual ou do centro do corpo esférico) veñen dados, respectivamente, polas ecuacións $ arrow(g) = - (G M)/(r^2) arrow(u)_r , V = - (G M)/r $ sendo $G$ a chamada constante de gravitación universal que, no SI, ten un valor de 6.672·10⁻¹¹ Nm²kg⁻². O vector $arrow(u)_r$ é un vector unitario na dirección da recta que une os dous puntos (masa axente do campo e punto onde se define o mesmo), indicando o signo negativo que a forza intercambiada será sempre atractiva.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
@@ -192951,7 +193011,7 @@
     ]
   },
   {
-    "termo": "lei de gravitación universal",
+    "termo": "lei da gravitación universal",
     "ten_ecuacions": false,
     "ten_figuras": false,
     "relacionadas": [
@@ -210551,82 +210611,7 @@
           "gl": {
             "Denominacion": "masa gravitatoria",
             "VarianteXeografica": "",
-            "Definicion": "Axente do campo gravitatorio, é dicir, característica da materia pola que dous corpos se exercen entre si unha forza de atracción gravitatoria, tal como indica a lei da gravitación universal de Newton. Recibe tamén o nome de masa pesante. Xa na mecánica clásica parecía claro que era proporcional á masa inercial, mg = k·mi , escollendo as unidades adecuadas, a constante de proporcionalidade resulta k=1 e ambas masas coinciden. Na relatividade xeral, Einstein fai desta igualdade un dos postulados básicos (V. principio de equivalencia). A maioría dos métodos empregados habitualmente para medir a masa, como balanzas, básculas ou dinamómetros, miden a forza con que o corpo é atraído pola Terra, é dicir, un aspecto derivado da masa gravitatoria do mesmo.",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [
-              "dicfb"
-            ],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "GL",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "en": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "EN",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          },
-          "es": {
-            "Denominacion": "",
-            "VarianteXeografica": "",
-            "Definicion": "",
-            "Simbolo": "",
-            "Sinonimos": [],
-            "Fontes": [],
-            "Feminino": "",
-            "Xenero": "",
-            "Numero": "",
-            "TipoDenominacion": "",
-            "ValorNormativo": "",
-            "ClasePalabra": "",
-            "Rexistro": "",
-            "TipoAbreviacion": "",
-            "CodLingua": "ES",
-            "AtributoTemporal": "",
-            "AtributoPropiedade": "",
-            "AtributoPlanificacion": ""
-          }
-        }
-      }
-    ]
-  },
-  {
-    "termo": "masa gravitatoria",
-    "ten_ecuacions": false,
-    "ten_figuras": false,
-    "relacionadas": [],
-    "acepcions": [
-      {
-        "areas": [],
-        "lingua": {
-          "gl": {
-            "Denominacion": "masa gravitatoria",
-            "VarianteXeografica": "",
-            "Definicion": "V. masa.",
+            "Definicion": "Axente do campo gravitatorio, é dicir, característica da materia pola que dous corpos se exercen entre si unha forza de atracción gravitatoria, tal como indica a lei da gravitación universal de Newton. Recibe tamén o nome de masa pesante. Xa na mecánica clásica parecía claro que era proporcional á masa inercial, mg = k·mi , escollendo as unidades adecuadas, a constante de proporcionalidade resulta k=1 e ambas masas coinciden. Na relatividade xeral, Einstein fai desta igualdade un dos postulados básicos (V. principio de equivalencia). A maioría dos métodos empregados habitualmente para medir a masa, como balanzas, básculas ou dinamómetros, miden a forza con que o corpo é atraído pola Terra, é dicir, un aspecto derivado da súa masa gravitatoria.",
             "Simbolo": "",
             "Sinonimos": [],
             "Fontes": [
