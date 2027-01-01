@@ -9,6 +9,14 @@ Termos concretos:
 - 'Ritcher, escala de' ten un ' 4. ' problemático
 - referencias a 'Sellmeier, ecuación de', pero non está no dicionario (dixital nin papel)
 - 'intensidade' non está
+- 'portador de carga' non está
+- 'integral' non está
+- 'pé de rei' non está
+- 'fusión' non está (sublimación/ebulición)
+- 'probabilismo' non está
+- 'interacción gravitatoria' non está
+- 'sistema termodinámico' non está
+- 'química orgánica/analítica/etc.' non están
 
 Notas xerais:
 - Hai termos que están no dicionario real e non nos DOCX
@@ -16,3 +24,4 @@ Notas xerais:
 - Hai termos (prágrafos do XML) completamente baleiros
 - Hai termos (prágrafos do XML) con termos pero sen definción
 - no dicionario en papel, faltan as páxinas 416 a 449 (parte da P, toda a Q, parte da R)
+- o esquema non comproba que .termo == .acepcions[].lingua.gl.Denominacion
